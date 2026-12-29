@@ -1,0 +1,17 @@
+# Dependencies
+node_modules/
+
+# Wrangler (Cloudflare) local state and secrets
+.wrangler/
+.dev.vars
+
+# Logs and local debug output
+*.log
+npm-debug.log*
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp

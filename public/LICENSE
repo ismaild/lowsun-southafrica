@@ -1,0 +1,24 @@
+# Asset licence
+
+The game's **asset files** are licensed under the
+[Creative Commons Attribution-NonCommercial 4.0 International licence (CC BY-NC 4.0)](https://creativecommons.org/licenses/by-nc/4.0/).
+
+Copyright (c) 2026 Ismail Dhorat
+
+You may copy, share and adapt these assets for non-commercial purposes, provided
+you give appropriate credit to Ismail Dhorat and indicate if changes were made.
+You may not use them for commercial purposes.
+
+## Covered by this licence
+
+- `public/assets/`
+- `public/assets-chapmans/`
+- `public/assets-franschhoek/`
+- `public/assets-mafika/`
+- `public/assets-signalhill/`
+- `public/assets-forest/`
+
+## Not covered by this licence
+
+The code in `public/*.js`, `public/index.html` and `src/` is licensed under the
+MIT licence in `LICENSE`.
